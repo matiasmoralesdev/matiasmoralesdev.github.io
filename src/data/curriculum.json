@@ -301,6 +301,45 @@
   ],
   "courses": [
     {
+      "name": "Curso Completo de Bases de datos MongoDB y NoSQL.",
+      "institution": "Udemy",
+      "year": "2026",
+      "description": "Curso de base de datos NoSQL con MongoDB, incluyendo modelado de datos, consultas avanzadas y optimización de rendimiento.",
+      "certifications": [
+        {
+          "name": "Certificado de finalización",
+          "url": "https://www.udemy.com/certificate/UC-7f10cc9e-6cc1-42c5-939f-7e51774c87b1/",
+          "thumbnail": "https://udemy-certificate.s3.amazonaws.com/image/UC-7f10cc9e-6cc1-42c5-939f-7e51774c87b1.jpg?v=1769093768000"
+        }
+      ]
+    },
+    {
+      "name": "Learn jQuery - For Beginners",
+      "institution": "Udemy",
+      "year": "2020",
+      "description": "Curso de introducción a jQuery, cubriendo selección de elementos, manipulación del DOM, eventos y efectos.",
+      "certifications": [
+        {
+          "name": "Certificado de finalización",
+          "url": "https://www.udemy.com/certificate/UC-AJ6LPCQM/",
+          "thumbnail": "https://udemy-certificate.s3.amazonaws.com/image/UC-AJ6LPCQM.jpg?v=1578191781000"
+        }
+      ]
+    },
+    {
+      "name": "Visual Studio Code: Mejora tu velocidad para codificar",
+      "institution": "Udemy",
+      "year": "2019",
+      "description": "Curso de productividad en Visual Studio Code, incluyendo atajos de teclado, extensiones y configuración avanzada.",
+      "certifications": [
+        {
+          "name": "Certificado de finalización",
+          "url": "https://www.udemy.com/certificate/UC-N7V3PRLO/",
+          "thumbnail": "https://udemy-certificate.s3.amazonaws.com/image/UC-N7V3PRLO.jpg?v=1577670585000"
+        }
+      ]
+    },
+    {
       "name": "Curso Full Stack Web Developer",
       "institution": "Educación IT",
       "year": "2019",
