@@ -329,6 +329,19 @@
   ],
   "courses": [
     {
+      "name": "Power BI: Tu primer paso al análisis de datos",
+      "institution": "Udemy",
+      "year": "2026",
+      "description": "Curso de Power BI, incluyendo visualización de datos, creación de informes y análisis de datos.",
+      "certifications": [
+        {
+          "name": "Certificado de finalización",
+          "url": "https://www.udemy.com/certificate/UC-3542d4c0-7324-47f6-82eb-75820a4e4b41/",
+          "thumbnail": "https://udemy-certificate.s3.amazonaws.com/image/UC-7f10cc9e-6cc1-42c5-939f-7e51774c87b1.jpg?v=1769093768000"
+        }
+      ]
+    },
+    {
       "name": "Curso Completo de Bases de datos MongoDB y NoSQL.",
       "institution": "Udemy",
       "year": "2026",
