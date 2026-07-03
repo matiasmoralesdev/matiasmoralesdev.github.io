@@ -60,7 +60,7 @@ defineProps<{
     border-radius: 2px;
 }
 
-.courses-grid {
+.courses-list {
     display: grid;
     gap: 20px;
 }

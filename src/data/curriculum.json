@@ -67,9 +67,9 @@
           "description": "Aplicación web, API y Webjobs para la gestión de Descargos de estaciones eléctricas",
           "technologies": [".NET Framework 4.8", ".NET 8"],
           "contributions": [
-            "Diseño y desarrollo de API REST para gestión de descargos",
-            "Implementación de Webjobs para procesamiento automático",
-            "Migración de .NET Framework 4.8 a .NET 8"
+            "Mantenimiento y desarrollo de nuevas funcionalidades en la aplicación web",
+            "Resolución de incidencias y optimización de rendimiento",
+            "Implementación de servicios web y Webjobs para procesamiento en segundo plano"
           ]
         },
         {
@@ -77,9 +77,9 @@
           "description": "Aplicación móvil para la gestión de Descargos de estaciones eléctricas",
           "technologies": [".NET for Android"],
           "contributions": [
-            "Desarrollo de aplicación móvil con .NET MAUI para Android",
+            "Implementación de nuevas funcionalidades en la aplicación móvil",
             "Sincronización de datos offline-first",
-            "Integración con API de descargos"
+            "Implementación de multienvironment y soporte para múltiples versiones de Android"
           ]
         },
         {
@@ -312,6 +312,34 @@
           "thumbnail": "https://api.educacionit.com/pdf/certificados/matias-alberto-morales-365288/39413?content_type=jpeg&thumbnail=1"
         }
       ]
+    },
+    {
+      "name": "Google Cloud Essentials Badges",
+      "institution": "QwikLabs GCP Essentials, Machine Learning APIs, Gsuite Essentials",
+      "year": "2019",
+      "description": "Curso de introducción a Google Cloud Platform, incluyendo servicios de Machine Learning y Gsuite.",
+      "certifications": []
+    },
+    {
+      "name": "Study Jam Flutter",
+      "institution": "Desarrollo de Aplicación para Android/IOS",
+      "year": "2018",
+      "description": "Curso de desarrollo de aplicaciones móviles utilizando Flutter para Android e iOS.",
+      "certifications": []
+    },
+    {
+      "name": "My First Flutter APP",
+      "institution": "Desarrollo de Aplicaciones nativas para Android/IOS",
+      "year": "2018",
+      "description": "Curso introductorio a la programación de aplicaciones móviles nativas con Flutter.",
+      "certifications": []
+    },
+    {
+      "name": "Desarrollo de Aplicaciones Móviles.",
+      "institution": "Universidad Complutense de Madrid/Google",
+      "year": "2017",
+      "description": "Curso de desarrollo de aplicaciones móviles para Android e iOS, incluyendo diseño de interfaces y optimización de rendimiento.",
+      "certifications": []
     }
   ],
   "education": [
