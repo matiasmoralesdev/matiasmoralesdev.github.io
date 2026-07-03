@@ -436,7 +436,58 @@
       "institution": "QwikLabs GCP Essentials, Machine Learning APIs, Gsuite Essentials",
       "year": "2019",
       "description": "Curso de introducción a Google Cloud Platform, incluyendo servicios de Machine Learning y Gsuite.",
-      "certifications": []
+      "certifications": [
+        {
+          "name": "Perfil publico de QwikLabs",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543",
+          "thumbnail": "/courses/thumbs/qwiklabs_all.png"
+        },
+        {
+          "name": "Deploying Applications",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/93008",
+          "thumbnail": "https://cdn.qwiklabs.com/Fz7sCSo2iJApGn%2FoZjOisCWRrHhQ%2FwrdbIuRcra9%2Boo%3D"
+        },
+        {
+          "name": "API de aprendizaje automático",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/92603",
+          "thumbnail": "https://cdn.qwiklabs.com/h1oSCgILC%2BygsbwXJ%2FNIHytcg5NeP26q8PPzXm%2BEY9Q%3D"
+        },
+        {
+          "name": "Modelo de referencia: Infraestructura",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/91989",
+          "thumbnail": "https://cdn.qwiklabs.com/NtUPpJDEaMXjCLLydHa47LdBW7IP6zpfKCLNt4L%2FhLo%3D"
+        },
+        {
+          "name": "Baseline: Deploy & Develop",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/90690",
+          "thumbnail": "https://cdn.qwiklabs.com/Gr1dCDnlpdxxbYz2dNePcJKGBU3sH021gWn40LuGg1Y%3D"
+        },
+        {
+          "name": "Conceptos básicos de Google Workspace",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/90038",
+          "thumbnail": "https://cdn.qwiklabs.com/CKnYret489G5sb2kt5Max5O%2BK4N%2BZDZA0q1u0N0GNJ4%3D"
+        },
+        {
+          "name": "Introducción al AA: procesamiento de imágenes",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/89850",
+          "thumbnail": "https://cdn.qwiklabs.com/f0wGmHk9O3qo%2BYGiBpDkuT%2B6eNW5Qfsc3UUbpoG2x%2F4%3D"
+        },
+        {
+          "name": "Introducción al AA: procesamiento de lenguaje",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/89624",
+          "thumbnail": "https://cdn.qwiklabs.com/0wekUhvq2FF50%2F0HIIal5pTmSO8Sz%2BUQT34itcZG%2BSI%3D"
+        },
+        {
+          "name": "Modelo de referencia: datos, AA, IA",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/89524",
+          "thumbnail": "https://cdn.qwiklabs.com/mUeNKNWDtaeEhrbfOk9ZeoVzk2S1rvU5FFHfT%2BeD2%2F4%3D"
+        },
+        {
+          "name": "Conceptos básicos de Google Cloud",
+          "url": "https://www.skills.google/public_profiles/2237a266-a5ae-47e0-a01a-ce6929d16543/badges/88440",
+          "thumbnail": "https://cdn.qwiklabs.com/jsSYBfmx0HU2%2FS0jWJkOq61EBGLdXopfwcjxqGcmdq8%3D"
+        }
+      ]
     },
     {
       "name": "Study Jam Flutter",
