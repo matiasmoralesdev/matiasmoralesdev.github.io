@@ -263,6 +263,34 @@
             "Integración de dashboards y reportes",
             "Gestiona de usuarios y permisos del sistema"
           ]
+        },
+        {
+          "title": "ISolidos Web",
+          "description": "Aplicación web para gestión de sólidos en petróleo",
+          "technologies": ["C#", ".NET", "SQL Server", "JavaScript", "SQLite"],
+          "contributions": [
+            "Desarrollo de la aplicación web para la gestión de sólidos",
+            "Implementación de formularios y validaciones",
+            "Integración con la base de datos SQLite y exportación de datos para utilizar en la aplicación de escritorio",
+            "Exportación de reportes a formato PDF"
+          ]
+        },
+        {
+          "title": "ISolidos App",
+          "description": "Aplicación de escritorio para carga de datos de sólidos en petróleo",
+          "technologies": [
+            "C#",
+            ".NET",
+            "SQL Server",
+            "Windows Forms",
+            "SQLite"
+          ],
+          "contributions": [
+            "Actualización de la aplicación base de Windows Forms con una interfaz más moderna",
+            "Implementación de calculos y graficos para la visualización de datos",
+            "Integración con la base de datos SQLite",
+            "Importación y exportación de datos entre la aplicación y el sistema central"
+          ]
         }
       ],
       "image": "/jobs/eximo_bg.png",
