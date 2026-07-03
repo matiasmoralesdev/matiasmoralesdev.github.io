@@ -204,7 +204,7 @@ defineEmits<{
 
   .actions {
     width: 100%;
-    justify-content: space-between;
+    justify-content: center;
   }
 
   .download-cv-btn {
