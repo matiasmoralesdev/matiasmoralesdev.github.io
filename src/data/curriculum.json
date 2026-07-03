@@ -125,11 +125,21 @@
         {
           "title": "SinVisitas",
           "description": "Aplicación web para gestión de alquileres e inmuebles",
-          "technologies": ["React", "Node.js", "MongoDB", "PHP"],
+          "technologies": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "PHP",
+            "Express",
+            "CakePHP",
+            ".NET 6"
+          ],
           "contributions": [
             "Desarrollo frontend con React y componentes reutilizables",
             "Backend API con Node.js y Express",
-            "Modelado de datos NoSQL en MongoDB"
+            "Modelado de datos NoSQL en MongoDB",
+            "Implementación de portal de pago y reservas en CakePHP",
+            "Implementación de servicio background para sincronización de datos entre sistemas."
           ]
         },
         {
@@ -174,7 +184,7 @@
       "company": "IT Comahue",
       "date": "Enero 2022 - Diciembre 2022",
       "description": "Desarrollo de aplicaciones .NET Fullstack",
-      "fullDescription": "Creación y mantenimiento de aplicaciones de escritorio y web utilizando el framework .NET, implementación de bases de datos robustas y lógica de negocio compleja en entornos empresariales.",
+      "fullDescription": "Tercerización de proyectos de Syndesis IT. Creación y mantenimiento de aplicaciones de escritorio y web utilizando el framework .NET, implementación de bases de datos robustas y lógica de negocio compleja en entornos empresariales.",
       "technologies": [
         "C#",
         ".NET Framework",
@@ -185,23 +195,43 @@
       ],
       "projects": [
         {
-          "title": "Aplicación de gestión empresarial multiplataforma",
-          "description": "Aplicación para gestionar diferentes aspectos de la empresa",
-          "technologies": ["C#", ".NET Framework", "WinForms", "SQL Server"],
+          "title": "Repsol Descargos Web",
+          "description": "Aplicación web, API y Webjobs para la gestión de Descargos de estaciones eléctricas",
+          "technologies": [".NET Framework 4.8", ".NET 8"],
           "contributions": [
-            "Desarrollo de módulos de negocio con WinForms",
-            "Diseño de base de datos relacional",
-            "Reportes con exportación a Excel y PDF"
+            "Mantenimiento y desarrollo de nuevas funcionalidades en la aplicación web",
+            "Resolución de incidencias y optimización de rendimiento",
+            "Implementación de servicios web y Webjobs para procesamiento en segundo plano"
           ]
         },
         {
-          "title": "Sistemas de reportes avanzados con exportación",
-          "description": "Sistema para generar reportes avanzados con opciones de exportación",
-          "technologies": ["C#", ".NET Framework", "SQL Server"],
+          "title": "Repsol Descargos Mobile",
+          "description": "Aplicación móvil para la gestión de Descargos de estaciones eléctricas",
+          "technologies": [".NET for Android"],
           "contributions": [
-            "Arquitectura de sistema de reportes personalizado",
-            "Optimización de consultas SQL complejas",
-            "Implementación de exportación a múltiples formatos"
+            "Implementación de nuevas funcionalidades en la aplicación móvil",
+            "Sincronización de datos offline-first",
+            "Implementación de multienvironment y soporte para múltiples versiones de Android"
+          ]
+        },
+        {
+          "title": "SinVisitas",
+          "description": "Aplicación web para gestión de alquileres e inmuebles",
+          "technologies": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "PHP",
+            "Express",
+            "CakePHP",
+            ".NET 6"
+          ],
+          "contributions": [
+            "Desarrollo frontend con React y componentes reutilizables",
+            "Backend API con Node.js y Express",
+            "Modelado de datos NoSQL en MongoDB",
+            "Implementación de portal de pago y reservas en CakePHP",
+            "Implementación de servicio background para sincronización de datos entre sistemas."
           ]
         }
       ],
