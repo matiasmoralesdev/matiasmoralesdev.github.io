@@ -65,7 +65,15 @@
         {
           "title": "Repsol Descargos Web",
           "description": "Aplicación web, API y Webjobs para la gestión de Descargos de estaciones eléctricas",
-          "technologies": [".NET Framework 4.8", ".NET 8"],
+          "technologies": [
+            ".NET Framework 4.8",
+            ".NET 8",
+            "Entity Framework",
+            "SQL Server",
+            "Entity Framework Core",
+            "SignalR",
+            "IIS"
+          ],
           "contributions": [
             "Mantenimiento y desarrollo de nuevas funcionalidades en la aplicación web",
             "Resolución de incidencias y optimización de rendimiento",
@@ -75,7 +83,7 @@
         {
           "title": "Repsol Descargos Mobile",
           "description": "Aplicación móvil para la gestión de Descargos de estaciones eléctricas",
-          "technologies": [".NET for Android"],
+          "technologies": [".NET for Android", "SignalR", "SQLite"],
           "contributions": [
             "Implementación de nuevas funcionalidades en la aplicación móvil",
             "Sincronización de datos offline-first",
@@ -107,9 +115,9 @@
           "description": "Aplicación web para la gestión de trabajos de mantenimiento en estaciones eléctricas",
           "technologies": [".NET 8", "PostgreSQL"],
           "contributions": [
-            "Migración a .NET 8 y PostgreSQL",
-            "Optimización de consultas para mejor rendimiento",
-            "Implementación de auditoría y trazabilidad"
+            "Recuperación de una aplicación antigua en .NET Framework y migración a .NET 4.8",
+            "Sincronización con la aplicación móvil y backend en tiempo real",
+            "Implementación de nuevas funcionalidades y optimización de rendimiento"
           ]
         },
         {
@@ -117,8 +125,7 @@
           "description": "Aplicación móvil para la gestión de trabajos de mantenimiento en estaciones eléctricas",
           "technologies": ["Java (Android)"],
           "contributions": [
-            "Desarrollo multiplataforma en Java",
-            "Implementación de mapas y geolocalización",
+            "Recuperación de aplicaión antigua en Java para Android y adaptación a nuevas versiones de Android",
             "Comunicación con backend en tiempo real"
           ]
         },
@@ -165,9 +172,10 @@
         {
           "title": "IAltitude",
           "description": "Aplicación para gestionar sesiones de hipoxia intermitente y entrenamiento en altura en simuladores de vuelo y altura",
-          "technologies": [".NET 8", "WinForms"],
+          "technologies": [".NET 8", "WinForms", "MAUI Blazor"],
           "contributions": [
-            "Desarrollo de aplicación desktop con WinForms",
+            "Desarrollo de aplicación desktop con WinForms para la evaluación de sesiones de hipoxia intermitente",
+            "Implementación de aplicación Mobile con MAUI Blazor para la gestión de entrenamientos y sesiones",
             "Gestión de sesiones y datos biométricos",
             "Reportes y análisis de entrenamientos"
           ]
