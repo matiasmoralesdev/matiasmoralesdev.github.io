@@ -1,12 +1,14 @@
 import type { 
   JobExperience, 
   SkillCategory, 
-  Education 
+  Education, 
+  Courses
 } from './index'
 
 export interface ProfileData {
   name: string
   title: string
+  subtitle: string
   bio: string
   image: string
   cvPdf: string
@@ -26,4 +28,5 @@ export interface CurriculumDataFile {
   experience: JobExperience[]
   skills: SkillCategory[]
   education: Education[]
+  courses: Courses[]
 }
