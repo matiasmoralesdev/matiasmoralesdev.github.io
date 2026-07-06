@@ -83,7 +83,11 @@
         {
           "title": "Repsol Descargos Mobile",
           "description": "Aplicación móvil para la gestión de Descargos de estaciones eléctricas",
-          "technologies": [".NET for Android", "SignalR", "SQLite"],
+          "technologies": [
+            ".NET for Android",
+            "SignalR",
+            "SQLite"
+          ],
           "contributions": [
             "Implementación de nuevas funcionalidades en la aplicación móvil",
             "Sincronización de datos offline-first",
@@ -93,7 +97,10 @@
         {
           "title": "Repsol SEOS Trabajos",
           "description": "Aplicación web para la gestión de trabajos de mantenimiento en estaciones eléctricas",
-          "technologies": [".NET Framework 4.8", "MySQL"],
+          "technologies": [
+            ".NET Framework 4.8",
+            "MySQL"
+          ],
           "contributions": [
             "Desarrollo full-stack con ASP.NET MVC",
             "Diseño de base de datos relacional en MySQL",
@@ -103,7 +110,9 @@
         {
           "title": "Repsol SEOS Trabajos Mobile",
           "description": "Aplicación móvil para la gestión de trabajos de mantenimiento en estaciones eléctricas",
-          "technologies": ["Java (Android)"],
+          "technologies": [
+            "Java (Android)"
+          ],
           "contributions": [
             "Desarrollo de aplicación Android nativa en Java",
             "Sincronización con API backend",
@@ -113,7 +122,10 @@
         {
           "title": "SEOS Trabajos MX",
           "description": "Aplicación web para la gestión de trabajos de mantenimiento en estaciones eléctricas",
-          "technologies": [".NET 8", "PostgreSQL"],
+          "technologies": [
+            ".NET 8",
+            "PostgreSQL"
+          ],
           "contributions": [
             "Recuperación de una aplicación antigua en .NET Framework y migración a .NET 4.8",
             "Sincronización con la aplicación móvil y backend en tiempo real",
@@ -123,7 +135,9 @@
         {
           "title": "SEOS Trabajos MX Mobile",
           "description": "Aplicación móvil para la gestión de trabajos de mantenimiento en estaciones eléctricas",
-          "technologies": ["Java (Android)"],
+          "technologies": [
+            "Java (Android)"
+          ],
           "contributions": [
             "Recuperación de aplicaión antigua en Java para Android y adaptación a nuevas versiones de Android",
             "Comunicación con backend en tiempo real"
@@ -152,7 +166,11 @@
         {
           "title": "InnovaTracker",
           "description": "Aplicación web para la gestión de proyectos y tareas",
-          "technologies": ["Vue.js", "PostgreSQL", ".NET 8"],
+          "technologies": [
+            "Vue.js",
+            "PostgreSQL",
+            ".NET 8"
+          ],
           "contributions": [
             "Desarrollo de interfaz interactiva con Vue.js 3",
             "Backend con .NET 8 y Entity Framework Core",
@@ -162,7 +180,12 @@
         {
           "title": "Equal",
           "description": "Aplicación web para la gestión de igualdad de género en empresas",
-          "technologies": ["Angular", "NestJS", "PostgreSQL", ".NET 8"],
+          "technologies": [
+            "Angular",
+            "NestJS",
+            "PostgreSQL",
+            ".NET 8"
+          ],
           "contributions": [
             "Arquitectura completa de microservicios con NestJS",
             "Frontend robusto con Angular y TypeScript",
@@ -172,7 +195,11 @@
         {
           "title": "IAltitude",
           "description": "Aplicación para gestionar sesiones de hipoxia intermitente y entrenamiento en altura en simuladores de vuelo y altura",
-          "technologies": [".NET 8", "WinForms", "MAUI Blazor"],
+          "technologies": [
+            ".NET 8",
+            "WinForms",
+            "MAUI Blazor"
+          ],
           "contributions": [
             "Desarrollo de aplicación desktop con WinForms para la evaluación de sesiones de hipoxia intermitente",
             "Implementación de aplicación Mobile con MAUI Blazor para la gestión de entrenamientos y sesiones",
@@ -205,7 +232,10 @@
         {
           "title": "Repsol Descargos Web",
           "description": "Aplicación web, API y Webjobs para la gestión de Descargos de estaciones eléctricas",
-          "technologies": [".NET Framework 4.8", ".NET 8"],
+          "technologies": [
+            ".NET Framework 4.8",
+            ".NET 8"
+          ],
           "contributions": [
             "Mantenimiento y desarrollo de nuevas funcionalidades en la aplicación web",
             "Resolución de incidencias y optimización de rendimiento",
@@ -215,7 +245,9 @@
         {
           "title": "Repsol Descargos Mobile",
           "description": "Aplicación móvil para la gestión de Descargos de estaciones eléctricas",
-          "technologies": [".NET for Android"],
+          "technologies": [
+            ".NET for Android"
+          ],
           "contributions": [
             "Implementación de nuevas funcionalidades en la aplicación móvil",
             "Sincronización de datos offline-first",
@@ -265,7 +297,12 @@
         {
           "title": "IQuality",
           "description": "Sistema de gestión de calidad para empresas",
-          "technologies": ["C#", ".NET", "SQL Server", "JavaScript"],
+          "technologies": [
+            "C#",
+            ".NET",
+            "SQL Server",
+            "JavaScript"
+          ],
           "contributions": [
             "Desarrollo del módulo central de gestión de calidad",
             "Integración de dashboards y reportes",
@@ -275,7 +312,13 @@
         {
           "title": "ISolidos Web",
           "description": "Aplicación web para gestión de sólidos en petróleo",
-          "technologies": ["C#", ".NET", "SQL Server", "JavaScript", "SQLite"],
+          "technologies": [
+            "C#",
+            ".NET",
+            "SQL Server",
+            "JavaScript",
+            "SQLite"
+          ],
           "contributions": [
             "Desarrollo de la aplicación web para la gestión de sólidos",
             "Implementación de formularios y validaciones",
@@ -310,11 +353,25 @@
   "skills": [
     {
       "category": "Lenguajes de Programación",
-      "items": ["C#", "JavaScript", "Java", "PHP", "Python", "Dart"]
+      "items": [
+        "C#",
+        "JavaScript",
+        "Java",
+        "PHP",
+        "Python",
+        "Dart"
+      ]
     },
     {
       "category": "Frontend",
-      "items": ["React", "Vue.js", "Angular", "HTML5", "CSS3", "Tailwind"]
+      "items": [
+        "React",
+        "Vue.js",
+        "Angular",
+        "HTML5",
+        "CSS3",
+        "Tailwind"
+      ]
     },
     {
       "category": "Backend",
@@ -327,12 +384,42 @@
       ]
     },
     {
+      "category": "Mobile",
+      "items": [
+        ".NET MAUI Blazor",
+        "Flutter",
+        "Xamarin/.NET for Android"
+      ]
+    },
+    {
       "category": "Bases de Datos",
-      "items": ["SQL Server", "MySQL", "PostgreSQL", "MongoDB"]
+      "items": [
+        "SQL Server",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB"
+      ]
     },
     {
       "category": "DevOps & Tools",
-      "items": ["Docker", "Git", "CI/CD", "Azure", "Kubernetes"]
+      "items": [
+        "Docker",
+        "Git",
+        "CI/CD",
+        "Azure",
+        "Kubernetes"
+      ]
+    },
+    {
+      "category": "Documentación y Testing",
+      "items": [
+        "Documentación Funcional",
+        "Documentación Técnica",
+        "Pruebas Unitarias",
+        "Pruebas de Integración",
+        "Pruebas de Sistema",
+        "Pruebas de Aceptación"
+      ]
     }
   ],
   "courses": [
