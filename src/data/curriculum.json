@@ -4,7 +4,7 @@
     "title": "Senior Full Stack .NET Developer",
     "subtitle": "Backend • Frontend • Mobile • DevOps",
     "bio": "Desarrollador Full Stack apasionado por crear soluciones innovadoras",
-    "image": "/profile.png",
+    "image": "/avatar.jpg",
     "cvPdf": "/cv_matias_morales.pdf",
     "email": "matiasmorales.dev@gmail.com",
     "phone": "+54 299 5270858",
@@ -353,6 +353,7 @@
   "skills": [
     {
       "category": "Lenguajes de Programación",
+      "icon": "mdi:code-braces",
       "items": [
         "C#",
         "JavaScript",
@@ -364,6 +365,7 @@
     },
     {
       "category": "Frontend",
+      "icon": "mdi:monitor-dashboard",
       "items": [
         "React",
         "Vue.js",
@@ -375,6 +377,7 @@
     },
     {
       "category": "Backend",
+      "icon": "mdi:server",
       "items": [
         "ASP.NET Core",
         ".NET Framework",
@@ -385,6 +388,7 @@
     },
     {
       "category": "Mobile",
+      "icon": "mdi:cellphone",
       "items": [
         ".NET MAUI Blazor",
         "Flutter",
@@ -393,6 +397,7 @@
     },
     {
       "category": "Bases de Datos",
+      "icon": "mdi:database",
       "items": [
         "SQL Server",
         "MySQL",
@@ -402,6 +407,7 @@
     },
     {
       "category": "DevOps & Tools",
+      "icon": "mdi:tools",
       "items": [
         "Docker",
         "Git",
@@ -412,6 +418,7 @@
     },
     {
       "category": "Documentación y Testing",
+      "icon": "mdi:test-tube",
       "items": [
         "Documentación Funcional",
         "Documentación Técnica",

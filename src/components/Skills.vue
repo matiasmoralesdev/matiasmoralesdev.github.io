@@ -8,7 +8,12 @@
           :key="skill.category"
           class="skill-card glass"
         >
-          <h3>{{ skill.category }}</h3>
+          <h3>
+            <span class="skill-icon">
+              <Icon :icon="skill.icon" />
+            </span>
+            {{ skill.category }}
+          </h3>
           <div class="skill-items">
             <span v-for="item in skill.items" :key="item" class="skill-item">
               {{ item }}
@@ -22,6 +27,7 @@
 
 <script setup lang="ts">
 import type { SkillCategory } from '../types'
+import { Icon } from '@iconify/vue'
 
 defineProps<{
   skills: SkillCategory[]
@@ -46,9 +52,25 @@ defineProps<{
 }
 
 .skill-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin-bottom: 15px;
   font-size: 1.1rem;
   color: var(--accent);
+}
+
+/* Decorativo: el SVG de Iconify ya sale con aria-hidden. */
+.skill-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  font-size: 1.15rem;
 }
 
 .skill-items {

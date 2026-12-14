@@ -15,6 +15,8 @@ export interface JobExperience {
 
 export interface SkillCategory {
   category: string
+  /** Nombre de ícono de Iconify, p. ej. "mdi:database". */
+  icon: string
   items: string[]
 }
 
