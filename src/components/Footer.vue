@@ -20,12 +20,6 @@
   border-top: 1px solid var(--border);
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
 a {
   color: var(--accent);
   text-decoration: none;

@@ -1,7 +1,3 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 * {
   margin: 0;
   padding: 0;
@@ -32,6 +28,9 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  /* Reserva el espacio de la barra de scroll para que el contenido no se
+     desplace cuando el modal bloquea el scroll del body. */
+  scrollbar-gutter: stable;
 }
 
 /* Custom Scrollbar */
@@ -61,14 +60,34 @@ body {
   line-height: 1.6;
 }
 
-.app {
-  min-height: 100vh;
-}
-
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
+}
+
+/* SECCIONES (Experience, Skills, Courses, Education) */
+.section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), #00a8ff);
+  border-radius: 2px;
 }
 
 /* ANIMATIONS */
@@ -128,6 +147,10 @@ body {
 @media (max-width: 768px) {
   .container {
     padding: 0 15px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
   }
 }
 

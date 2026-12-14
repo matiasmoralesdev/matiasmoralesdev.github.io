@@ -4,7 +4,7 @@
       <h2 class="section-title">Experiencia Laboral</h2>
       <div class="experience-list">
         <div v-for="job in experience" :key="job.id" class="job-card" @click="$emit('select-job', job)" role="button"
-          tabindex="0" @keypress.enter="$emit('select-job', job)">
+          tabindex="0" @keydown.enter.prevent="$emit('select-job', job)" @keydown.space.prevent="$emit('select-job', job)">
           <div class="job-bg" v-if="job.image" :style="{ backgroundImage: `url(${job.image})` }"></div>
 
           <div class="job-content">
@@ -42,29 +42,6 @@ defineEmits<{
 </script>
 
 <style scoped>
-.section {
-  padding: 60px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.section-title {
-  font-size: 2rem;
-  margin-bottom: 40px;
-  position: relative;
-  padding-bottom: 15px;
-}
-
-.section-title::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 60px;
-  height: 4px;
-  background: linear-gradient(90deg, var(--accent), #00a8ff);
-  border-radius: 2px;
-}
-
 .experience-list {
   display: grid;
   gap: 25px;
@@ -159,10 +136,6 @@ defineEmits<{
 }
 
 @media (max-width: 768px) {
-  .section-title {
-    font-size: 1.5rem;
-  }
-
   .job-header {
     flex-direction: column;
   }

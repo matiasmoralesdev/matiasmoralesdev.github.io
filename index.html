@@ -5,6 +5,13 @@
     <link rel="icon" href="/profile.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Matías Morales - Curriculum Interactivo</title>
+    <script>
+      // Aplica el tema guardado antes del primer pintado para evitar el parpadeo.
+      // Debe coincidir con src/utils/theme.ts.
+      if (localStorage.getItem('darkMode') === 'true') {
+        document.documentElement.setAttribute('data-theme', 'dark')
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>

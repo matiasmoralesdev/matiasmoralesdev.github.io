@@ -22,29 +22,6 @@ defineProps<{
 </script>
 
 <style scoped>
-.section {
-  padding: 60px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.section-title {
-  font-size: 2rem;
-  margin-bottom: 40px;
-  position: relative;
-  padding-bottom: 15px;
-}
-
-.section-title::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 60px;
-  height: 4px;
-  background: linear-gradient(90deg, var(--accent), #00a8ff);
-  border-radius: 2px;
-}
-
 .education-list {
   display: grid;
   gap: 20px;
@@ -77,11 +54,5 @@ defineProps<{
   color: var(--text-secondary);
   font-size: 0.9rem;
   margin-top: 5px;
-}
-
-@media (max-width: 768px) {
-  .section-title {
-    font-size: 1.5rem;
-  }
 }
 </style>

@@ -1,14 +1,15 @@
 <template>
-  <Teleport to="body" v-if="true">
+  <Teleport to="body">
     <div class="modal-overlay" @click="$emit('close')">
-      <div class="modal" @click.stop ref="modalContent">
-        <button @click="$emit('close')" class="close-btn" aria-label="Close modal">✕</button>
+      <div class="modal" @click.stop role="dialog" aria-modal="true"
+        aria-labelledby="experience-modal-title">
+        <button @click="$emit('close')" class="close-btn" aria-label="Close modal" ref="closeButton">✕</button>
         <div class="modal-content">
 
           <div class="company-header">
             <img v-if="job.logo" :src="job.logo" :alt="`${job.company} logo`" class="company-logo" />
             <div class="company-info">
-              <h2>{{ job.title }}</h2>
+              <h2 id="experience-modal-title">{{ job.title }}</h2>
               <p class="company-modal">{{ job.company }} • {{ job.date }}</p>
 
               <a v-if="job.website" :href="job.website" target="_blank" rel="noopener noreferrer" class="company-link">
@@ -71,31 +72,46 @@
 </template>
 
 <script setup lang="ts">
-import { nextTick, ref } from 'vue'
-import anime from 'animejs'
+import { onMounted, onUnmounted, ref } from 'vue'
 import type { JobExperience } from '../types'
 import { Icon } from '@iconify/vue';
 
-const props = defineProps<{
+defineProps<{
   job: JobExperience
 }>()
 
-defineEmits<{
+const emit = defineEmits<{
   close: []
 }>()
 
-const modalContent = ref<HTMLElement>()
+const closeButton = ref<HTMLButtonElement>()
 
-nextTick(() => {
-  if (modalContent.value) {
-    anime({
-      targets: modalContent.value,
-      scale: [0.8, 1],
-      opacity: [0, 1],
-      duration: 400,
-      easing: 'easeOutElastic(1, .6)'
-    })
+// El modal se teletransporta a <body>, fuera de #app: marcar #app como inert
+// deja el fondo sin foco ni clics mientras el modal está abierto.
+const appRoot = document.getElementById('app')
+let previousFocus: HTMLElement | null = null
+let previousBodyOverflow = ''
+
+const onKeydown = (event: KeyboardEvent): void => {
+  if (event.key === 'Escape') {
+    emit('close')
   }
+}
+
+onMounted((): void => {
+  previousFocus = document.activeElement as HTMLElement | null
+  previousBodyOverflow = document.body.style.overflow
+  document.body.style.overflow = 'hidden'
+  if (appRoot) appRoot.inert = true
+  document.addEventListener('keydown', onKeydown)
+  closeButton.value?.focus()
+})
+
+onUnmounted((): void => {
+  document.removeEventListener('keydown', onKeydown)
+  if (appRoot) appRoot.inert = false
+  document.body.style.overflow = previousBodyOverflow
+  previousFocus?.focus()
 })
 </script>
 
@@ -125,6 +141,26 @@ nextTick(() => {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  /* Entrada con un leve rebote: la curva pasa de 1 y vuelve. */
+  animation: modalIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modal {
+    animation: none;
+  }
 }
 
 .modal-content {
@@ -146,18 +182,6 @@ nextTick(() => {
   color: var(--text-secondary);
   transition: var(--transition);
   z-index: 10;
-}
-
-.close-btn {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  background: none;
-  border: none;
-  font-size: 1.5rem;
-  cursor: pointer;
-  color: var(--text-secondary);
-  transition: var(--transition);
 }
 
 .close-btn:hover {
@@ -259,25 +283,6 @@ nextTick(() => {
   animation: slideIn 0.4s ease;
 }
 
-.projects-list {
-  list-style: none;
-}
-
-.projects-list li {
-  padding: 8px 0;
-  padding-left: 25px;
-  position: relative;
-  color: var(--text-secondary);
-}
-
-.projects-list li::before {
-  content: '→';
-  position: absolute;
-  left: 0;
-  color: var(--accent);
-  font-weight: bold;
-}
-
 .contributions-list {
   list-style: none;
 }
@@ -297,17 +302,6 @@ nextTick(() => {
   color: var(--accent);
   font-weight: bold;
   font-size: 1.2rem;
-}
-
-.contributions-list strong {
-  color: var(--text-primary);
-  display: block;
-  margin-bottom: 5px;
-}
-
-.contributions-list p {
-  font-size: 0.9rem;
-  margin: 0;
 }
 
 .projects-container {
@@ -395,28 +389,6 @@ nextTick(() => {
 
 .full-width {
   grid-column: 1 / -1;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(-10px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
 }
 
 @media (max-width: 768px) {

@@ -45,10 +45,3 @@ export interface Project {
   technologies: string[]
   contributions?: string[]
 }
-
-export interface CurriculumData {
-  experience: JobExperience[]
-  skills: SkillCategory[]
-  education: Education[]
-  courses: Courses[]
-}
