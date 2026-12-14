@@ -3,7 +3,7 @@
         <div class="container">
             <h2 class="section-title">Cursos y Certificaciones</h2>
             <div class="courses-list">
-                <div v-for="course in courses" :key="course.name" class="course-card">
+                <div v-for="course in courses" :key="course.name" class="course-card glass">
                     <h3>{{ course.name }}</h3>
                     <p class="institution">{{ course.institution }}</p>
                     <p class="year">{{ course.year }}</p>
@@ -43,16 +43,13 @@ defineProps<{
 }
 
 .course-card {
-    background: var(--bg-secondary);
-    padding: 20px;
-    border-radius: 10px;
-    border-left: 4px solid var(--accent);
+    padding: 24px;
     transition: var(--transition);
 }
 
+/* No es clickeable: el hover solo resalta el borde, sin desplazarla. */
 .course-card:hover {
-    box-shadow: var(--shadow);
-    transform: translateX(5px);
+    border-color: var(--accent-border);
 }
 
 .course-card h3 {
@@ -95,8 +92,9 @@ defineProps<{
     align-items: center;
     gap: 8px;
     padding: 10px;
-    border-radius: 8px;
-    background: var(--bg-primary);
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
     text-decoration: none;
     transition: var(--transition);
     color: var(--text-secondary);
@@ -106,9 +104,10 @@ defineProps<{
 }
 
 .cert-link:hover {
-    background: var(--accent);
-    color: white;
-    transform: scale(1.05);
+    color: var(--accent);
+    border-color: var(--accent-border);
+    background: var(--accent-soft);
+    transform: translateY(-2px);
 }
 
 .cert-thumbnail {

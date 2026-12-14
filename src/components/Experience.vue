@@ -3,7 +3,7 @@
     <div class="container">
       <h2 class="section-title">Experiencia Laboral</h2>
       <div class="experience-list">
-        <div v-for="job in experience" :key="job.id" class="job-card" @click="$emit('select-job', job)" role="button"
+        <div v-for="job in experience" :key="job.id" class="job-card glass" @click="$emit('select-job', job)" role="button"
           tabindex="0" @keydown.enter.prevent="$emit('select-job', job)" @keydown.space.prevent="$emit('select-job', job)">
           <div class="job-bg" v-if="job.image" :style="{ backgroundImage: `url(${job.image})` }"></div>
 
@@ -48,15 +48,25 @@ defineEmits<{
 }
 
 .job-card {
-  background: var(--bg-secondary);
-  padding: 25px;
-  border-radius: 10px;
-  border-left: 4px solid var(--accent);
+  padding: 25px 25px 25px 30px;
   cursor: pointer;
   transition: var(--transition);
   position: relative;
   overflow: hidden;
   width: 100%;
+}
+
+/* Acento fino a la izquierda: marca las tarjetas como abribles. */
+.job-card::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 0;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  z-index: 1;
 }
 
 .job-bg {
@@ -79,8 +89,10 @@ defineEmits<{
 }
 
 .job-card:hover {
-  transform: translateX(5px);
-  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+  background: var(--surface-hover);
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-hover);
 }
 
 .job-header {
@@ -121,10 +133,11 @@ defineEmits<{
 }
 
 .tech-tag {
-  background: rgba(0, 102, 204, 0.2);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
   color: var(--accent);
-  padding: 4px 10px;
-  border-radius: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 500;
 }

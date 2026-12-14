@@ -13,10 +13,11 @@
 
 <style scoped>
 .footer {
-  background: var(--bg-secondary);
   padding: 30px;
+  margin-top: 20px;
   text-align: center;
   color: var(--text-secondary);
+  font-size: 0.9rem;
   border-top: 1px solid var(--border);
 }
 

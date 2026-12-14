@@ -42,8 +42,8 @@ const selectJob = (job: JobExperience): void => {
 
 <style scoped>
 .app {
+  /* Sin fondo propio: el del body y sus luces (style.css) quedan visibles. */
   min-height: 100vh;
-  background-color: var(--bg-primary);
   color: var(--text-primary);
   transition: var(--transition);
 }

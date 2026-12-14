@@ -122,7 +122,8 @@ onUnmounted((): void => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(10, 14, 22, 0.55);
+  backdrop-filter: blur(6px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -130,13 +131,15 @@ onUnmounted((): void => {
   animation: fadeIn 0.3s ease;
 }
 
+/* Casi opaco a propósito: el texto largo necesita un fondo de contraste estable. */
 .modal {
-  background: var(--bg-primary);
-  border-radius: 15px;
+  background: var(--surface-strong);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
   max-width: 1000px;
   width: 90%;
   max-height: 80vh;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -156,13 +159,6 @@ onUnmounted((): void => {
     transform: scale(1);
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .modal {
-    animation: none;
-  }
-}
-
 .modal-content {
   overflow-y: auto;
   overflow-x: hidden;
@@ -226,22 +222,24 @@ onUnmounted((): void => {
   font-weight: 600;
   transition: var(--transition);
   padding: 8px 12px;
-  border-radius: 6px;
-  background: rgba(0, 102, 204, 0.1);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
   margin-right: 10px;
 }
 
 .company-link:hover {
-  background: rgba(0, 102, 204, 0.2);
+  background: var(--accent);
+  color: var(--on-accent);
   transform: translateX(3px);
 }
 
 .tech-section {
   background: var(--bg-secondary);
   padding: 20px;
-  border-radius: 10px;
+  border-radius: 14px;
   margin-bottom: 25px;
-  border-left: 4px solid var(--accent);
+  border: 1px solid var(--border);
 }
 
 .tech-section h3 {
@@ -276,7 +274,8 @@ onUnmounted((): void => {
 
 .tag {
   background: var(--accent);
-  color: white;
+  color: var(--on-accent);
+  font-weight: 500;
   padding: 6px 14px;
   border-radius: 20px;
   font-size: 0.85rem;
@@ -312,15 +311,14 @@ onUnmounted((): void => {
 
 .project-card {
   background: var(--bg-secondary);
-  padding: 16px;
-  border-radius: 8px;
-  border-left: 3px solid var(--accent);
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
   transition: var(--transition);
 }
 
 .project-card:hover {
-  box-shadow: var(--shadow);
-  transform: translateX(3px);
+  border-color: var(--accent-border);
 }
 
 .project-title {
@@ -372,18 +370,18 @@ onUnmounted((): void => {
 }
 
 .tech-tag {
-  background: rgba(0, 102, 204, 0.15);
+  background: var(--accent-soft);
   color: var(--accent);
   padding: 4px 10px;
-  border-radius: 16px;
+  border-radius: 999px;
   font-size: 0.75rem;
-  border: 1px solid rgba(0, 102, 204, 0.3);
+  border: 1px solid var(--accent-border);
   transition: var(--transition);
 }
 
 .tech-tag:hover {
   background: var(--accent);
-  color: white;
+  color: var(--on-accent);
   border-color: var(--accent);
 }
 

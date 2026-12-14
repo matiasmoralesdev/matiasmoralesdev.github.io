@@ -5,24 +5,59 @@
 }
 
 :root {
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8f9fa;
-  --text-primary: #1a1a1a;
-  --text-secondary: #666666;
-  --accent: #0066cc;
-  --border: #e0e0e0;
-  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --bg-primary: #f4f6fb;
+  --bg-secondary: #eef1f7;
+  --text-primary: #0f172a;
+  --text-secondary: #4b5563;
+  /* Un poco más oscuro que el #0066cc original para llegar a 4.5:1 en las
+     etiquetas sobre fondos tintados. */
+  --accent: #005fbf;
+  /* Segundo tono de los degradados. Se usa en el nombre del header, así que
+     mantiene al menos 3:1 de contraste (texto grande) contra el fondo. */
+  --accent-2: #0090e0;
+  --accent-soft: rgba(0, 95, 191, 0.1);
+  --accent-border: rgba(0, 95, 191, 0.3);
+  /* Texto sobre fondos de color --accent. */
+  --on-accent: #ffffff;
+  --border: rgba(15, 23, 42, 0.1);
+  --shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+  --shadow-hover: 0 12px 32px rgba(15, 23, 42, 0.12);
   --transition: all 0.3s ease;
+
+  /* Superficies de vidrio */
+  --surface: rgba(255, 255, 255, 0.6);
+  --surface-hover: rgba(255, 255, 255, 0.8);
+  --surface-strong: rgba(255, 255, 255, 0.96);
+  --glass-border: rgba(15, 23, 42, 0.08);
+  --radius: 16px;
+  --blur: 14px;
+
+  /* Luces del fondo */
+  --glow-1: rgba(0, 95, 191, 0.14);
+  --glow-2: rgba(0, 168, 255, 0.12);
 }
 
 [data-theme="dark"] {
-  --bg-primary: #1a1a1a;
-  --bg-secondary: #2d2d2d;
-  --text-primary: #ffffff;
-  --text-secondary: #b0b0b0;
+  --bg-primary: #0f1115;
+  --bg-secondary: #181b22;
+  --text-primary: #f3f4f6;
+  --text-secondary: #a1a8b3;
   --accent: #4bc0d4;
-  --border: #444444;
-  --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --accent-2: #00a8ff;
+  --accent-soft: rgba(75, 192, 212, 0.12);
+  --accent-border: rgba(75, 192, 212, 0.3);
+  --on-accent: #0b1220;
+  --border: rgba(255, 255, 255, 0.1);
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.5);
+
+  --surface: rgba(255, 255, 255, 0.05);
+  --surface-hover: rgba(255, 255, 255, 0.08);
+  --surface-strong: rgba(22, 25, 32, 0.97);
+  --glass-border: rgba(255, 255, 255, 0.09);
+
+  --glow-1: rgba(75, 192, 212, 0.12);
+  --glow-2: rgba(0, 102, 204, 0.18);
 }
 
 html {
@@ -60,20 +95,56 @@ body {
   line-height: 1.6;
 }
 
+/* Luces suaves fijas detrás del contenido: le dan algo que desenfocar al vidrio. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(40rem 40rem at 10% 0%, var(--glow-1), transparent 70%),
+    radial-gradient(36rem 36rem at 95% 35%, var(--glow-2), transparent 70%),
+    radial-gradient(30rem 30rem at 30% 100%, var(--glow-1), transparent 70%);
+}
+
+/* Foco visible solo para teclado */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
+/* Superficie de vidrio compartida por header y tarjetas. */
+.glass {
+  background: var(--surface);
+  backdrop-filter: blur(var(--blur)) saturate(140%);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Sin desenfoque, el vidrio translúcido pierde legibilidad: se usa un fondo opaco. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: var(--surface-strong);
+  }
+}
+
 /* SECCIONES (Experience, Skills, Courses, Education) */
 .section {
   padding: 60px 0;
-  border-bottom: 1px solid var(--border);
 }
 
 .section-title {
   font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   margin-bottom: 40px;
   position: relative;
   padding-bottom: 15px;
@@ -86,7 +157,7 @@ body {
   left: 0;
   width: 60px;
   height: 4px;
-  background: linear-gradient(90deg, var(--accent), #00a8ff);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
   border-radius: 2px;
 }
 
@@ -143,8 +214,27 @@ body {
   }
 }
 
+/* Respeta la preferencia del sistema de reducir el movimiento. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* RESPONSIVE */
 @media (max-width: 768px) {
+  :root {
+    --blur: 10px;
+  }
+
   .container {
     padding: 0 15px;
   }
@@ -153,4 +243,3 @@ body {
     font-size: 1.5rem;
   }
 }
-

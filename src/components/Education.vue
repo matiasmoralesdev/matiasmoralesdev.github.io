@@ -3,7 +3,7 @@
     <div class="container">
       <h2 class="section-title">Educación</h2>
       <div class="education-list">
-        <div v-for="edu in education" :key="edu.id" class="education-card">
+        <div v-for="edu in education" :key="edu.id" class="education-card glass">
           <h3>{{ edu.degree }}</h3>
           <p class="institution">{{ edu.institution }}</p>
           <p class="year">{{ edu.year }}</p>
@@ -28,16 +28,13 @@ defineProps<{
 }
 
 .education-card {
-  background: var(--bg-secondary);
-  padding: 20px;
-  border-radius: 10px;
-  border-left: 4px solid var(--accent);
+  padding: 24px;
   transition: var(--transition);
 }
 
+/* No es clickeable: el hover solo resalta el borde, sin desplazarla. */
 .education-card:hover {
-  box-shadow: var(--shadow);
-  transform: translateX(5px);
+  border-color: var(--accent-border);
 }
 
 .education-card h3 {

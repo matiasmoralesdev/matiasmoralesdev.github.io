@@ -6,7 +6,7 @@
         <div 
           v-for="skill in skills" 
           :key="skill.category"
-          class="skill-card"
+          class="skill-card glass"
         >
           <h3>{{ skill.category }}</h3>
           <div class="skill-items">
@@ -36,21 +36,19 @@ defineProps<{
 }
 
 .skill-card {
-  background: var(--bg-secondary);
   padding: 25px;
-  border-radius: 10px;
-  border-top: 3px solid var(--accent);
   transition: var(--transition);
 }
 
+/* No es clickeable: el hover solo resalta el borde, sin desplazarla. */
 .skill-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow);
+  border-color: var(--accent-border);
 }
 
 .skill-card h3 {
   margin-bottom: 15px;
   font-size: 1.1rem;
+  color: var(--accent);
 }
 
 .skill-items {
@@ -60,18 +58,17 @@ defineProps<{
 }
 
 .skill-item {
-  background: var(--bg-primary);
-  padding: 6px 12px;
-  border-radius: 6px;
+  background: var(--surface);
+  padding: 5px 12px;
+  border-radius: 999px;
   font-size: 0.85rem;
   border: 1px solid var(--border);
   transition: var(--transition);
 }
 
 .skill-item:hover {
-  background: var(--accent);
-  color: white;
-  border-color: var(--accent);
+  color: var(--accent);
+  border-color: var(--accent-border);
 }
 
 @media (max-width: 768px) {
