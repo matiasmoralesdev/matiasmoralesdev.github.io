@@ -2,37 +2,53 @@
     <section class="section courses-section">
         <div class="container">
             <h2 class="section-title">Cursos y Certificaciones</h2>
-            <div class="courses-list">
-                <div v-for="course in courses" :key="course.name" class="course-card glass">
-                    <h3>{{ course.name }}</h3>
-                    <p class="institution">{{ course.institution }}</p>
-                    <p class="year">{{ course.year }}</p>
-                    <p class="description">{{ course.description }}</p>
-                    
-                    <div v-if="course.certifications && course.certifications.length" class="certifications">
-                        <div v-for="certification in course.certifications" :key="certification.name" class="certification-item">
-                            <a :href="certification.url" target="_blank" rel="noopener noreferrer" class="cert-link">
-                                <img v-if="certification.thumbnail" :src="certification.thumbnail" :alt="certification.name" class="cert-thumbnail" />
-                                <div v-else class="cert-icon">
-                                    <Icon icon="mdi:trophy" />
+            <ol class="timeline">
+                <li v-for="group in coursesByYear" :key="group.year" class="timeline-item">
+                    <p class="timeline-date">{{ group.year }}</p>
+                    <div class="courses-list">
+                        <div v-for="course in group.courses" :key="course.name" class="course-card glass">
+                            <h3>{{ course.name }}</h3>
+                            <p class="institution">{{ course.institution }}</p>
+                            <p class="description">{{ course.description }}</p>
+
+                            <div v-if="course.certifications && course.certifications.length" class="certifications">
+                                <div v-for="certification in course.certifications" :key="certification.name" class="certification-item">
+                                    <a :href="certification.url" target="_blank" rel="noopener noreferrer" class="cert-link">
+                                        <img v-if="certification.thumbnail" :src="certification.thumbnail" :alt="certification.name" class="cert-thumbnail" />
+                                        <div v-else class="cert-icon">
+                                            <Icon icon="mdi:trophy" />
+                                        </div>
+                                        <span class="cert-name">{{ certification.name }}</span>
+                                    </a>
                                 </div>
-                                <span class="cert-name">{{ certification.name }}</span>
-                            </a>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
+                </li>
+            </ol>
         </div>
     </section>
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue'
 import type { Courses } from '../types'
 import { Icon } from '@iconify/vue'
 
-defineProps<{
+const props = defineProps<{
     courses: Courses[]
 }>()
+
+// Agrupa años consecutivos: el JSON ya viene ordenado del más reciente al más antiguo.
+const coursesByYear = computed(() => {
+    const groups: { year: string, courses: Courses[] }[] = []
+    for (const course of props.courses) {
+        const last = groups[groups.length - 1]
+        if (last?.year === course.year) last.courses.push(course)
+        else groups.push({ year: course.year, courses: [course] })
+    }
+    return groups
+})
 
 </script>
 
@@ -60,12 +76,6 @@ defineProps<{
 .institution {
     color: var(--text-secondary);
     font-weight: 500;
-}
-
-.year {
-    color: var(--text-secondary);
-    font-size: 0.9rem;
-    margin-top: 5px;
     margin-bottom: 10px;
 }
 

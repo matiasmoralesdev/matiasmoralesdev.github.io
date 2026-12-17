@@ -161,6 +161,64 @@ body::before {
   border-radius: 2px;
 }
 
+/* LÍNEA DE TIEMPO (Experience, Courses), del más reciente al más antiguo.
+   Cada ítem dibuja su punto y el tramo de línea hasta el siguiente. */
+.timeline {
+  --timeline-gap: 28px;
+  --timeline-x: 178px;
+  --timeline-dot-y: 30px;
+  list-style: none;
+  display: grid;
+  gap: var(--timeline-gap);
+}
+
+.timeline-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  column-gap: 56px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  top: var(--timeline-dot-y);
+  left: calc(var(--timeline-x) - 7px);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 3px solid var(--accent);
+}
+
+.timeline-item:first-child::before {
+  background: var(--accent);
+  box-shadow: 0 0 0 5px var(--accent-soft);
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: calc(var(--timeline-dot-y) + 7px);
+  left: calc(var(--timeline-x) - 1px);
+  width: 2px;
+  height: calc(100% + var(--timeline-gap));
+  background: var(--accent-border);
+}
+
+.timeline-item:last-child::after {
+  height: calc(100% - var(--timeline-dot-y) - 7px);
+}
+
+.timeline-date {
+  padding-top: 25px;
+  text-align: right;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
 /* ANIMATIONS */
 @keyframes fadeIn {
   from {
@@ -241,5 +299,21 @@ body::before {
 
   .section-title {
     font-size: 1.5rem;
+  }
+
+  .timeline {
+    --timeline-x: 7px;
+    --timeline-dot-y: 5px;
+  }
+
+  .timeline-item {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+    padding-left: 28px;
+  }
+
+  .timeline-date {
+    padding-top: 0;
+    text-align: left;
   }
 }

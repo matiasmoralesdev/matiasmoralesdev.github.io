@@ -30,10 +30,68 @@
   },
   "experience": [
     {
+      "id": 4,
+      "title": "Desarrollador .NET Full Stack",
+      "company": "Eximo S.A.",
+      "date": "2026 - Actualidad",
+      "description": "Desarrollo de aplicaciones web y móviles con Blazor Server y MAUI Blazor",
+      "fullDescription": "Regreso a Eximo para trabajar en aplicaciones web y móviles con Blazor Server, MAUI Blazor y Razor, sobre Clean Architecture y API Gateway. Desarrollo de evolutivos, implementación de interfaces modernas adaptadas a mobile y tablets, y despliegue de aplicaciones en Play Store y App Store.",
+      "technologies": [
+        "Blazor Server",
+        "MAUI Blazor",
+        "Razor",
+        "API Gateway",
+        "Clean Architecture"
+      ],
+      "projects": [
+        {
+          "title": "Giardino Constructora",
+          "description": "Evolución del sistema de Giardino Constructora",
+          "technologies": [],
+          "contributions": [
+            "Desarrollo de evolutivos",
+            "Implementación de nuevas funcionalidades"
+          ]
+        },
+        {
+          "title": "JMAC END",
+          "description": "Aplicación móvil publicada en Play Store y App Store",
+          "technologies": [],
+          "contributions": [
+            "Mejoras en el código",
+            "Desarrollo de evolutivos",
+            "Despliegue en Play Store y App Store"
+          ]
+        },
+        {
+          "title": "CEC Aplicación de Afiliados",
+          "description": "Aplicación para afiliados, adaptada a uso mobile",
+          "technologies": [],
+          "contributions": [
+            "Implementación de UX/UI",
+            "Interfaces modernas y adaptadas a uso mobile"
+          ]
+        },
+        {
+          "title": "CEC Centro Recreativo",
+          "description": "Aplicación para el control de accesos al predio desde tablets",
+          "technologies": [],
+          "contributions": [
+            "Implementación de UX/UI",
+            "Interfaces modernas y adaptadas a uso en tablets"
+          ]
+        }
+      ],
+      "image": "/jobs/eximo_bg.png",
+      "logo": "/jobs/eximo.jpg",
+      "website": "https://eximo.com.ar",
+      "linkedin": "https://www.linkedin.com/company/eximo-software"
+    },
+    {
       "id": 1,
       "title": "Desarrollador Full Stack .NET",
       "company": "Syndesis IT",
-      "date": "Enero 2023 - Actualidad",
+      "date": "Enero 2023 - 2026",
       "description": "Desarrollo de aplicaciones web con ASP.NET Core, React y NESTJS",
       "fullDescription": "Responsable del desarrollo completo de aplicaciones empresariales utilizando tecnologías modernas del stack .NET. Implementación de APIs RESTful, componentes React y arquitecturas escalables con base de datos SQL Server. Para la mayoría de proyectos fui parte de la planificación y de definición de documentación técnica y funcional. Implementación de metodologías ágiles y prácticas de DevOps para asegurar la calidad y eficiencia del desarrollo.",
       "technologies": [
